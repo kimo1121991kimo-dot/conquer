@@ -1,0 +1,274 @@
+/* Layout Enhancement Fixes for Home Page */
+
+/* Main content container improvements */
+.main-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+/* Fix Discord widget positioning */
+.discord-widget-container {
+    position: fixed !important;
+    bottom: 20px !important;
+    left: 20px !important;
+    width: 350px !important;
+    height: 500px !important;
+    z-index: 1000 !important;
+    background: rgba(0, 0, 0, 0.9) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+    transition: transform 0.3s ease !important;
+}
+
+.discord-widget-container:hover {
+    transform: translateY(-5px) !important;
+}
+
+.discord-widget-container.minimized {
+    height: 60px !important;
+    overflow: hidden !important;
+}
+
+.discord-widget-container .discord-toggle {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    background: #5865F2 !important;
+    border: none !important;
+    color: white !important;
+    padding: 5px 10px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    z-index: 10 !important;
+}
+
+.discord-widget-container iframe {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 8px !important;
+}
+
+/* Fix sidenav positioning */
+.sidenav {
+    position: fixed !important;
+    top: 50% !important;
+    right: 20px !important;
+    transform: translateY(-50%) !important;
+    z-index: 999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin-top: 0 !important;
+}
+
+.sidenav a {
+    display: block !important;
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    background: #fff !important;
+    padding: 5px !important;
+}
+
+.sidenav a:hover {
+    transform: scale(1.1) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4) !important;
+}
+
+.sidenav a img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+}
+
+/* Center main content properly */
+.content-center {
+    text-align: center !important;
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+}
+
+/* Fix containerss layout */
+.containerss {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    position: relative !important;
+}
+
+.cover {
+    position: relative !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.centered {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    z-index: 2 !important;
+}
+
+/* Improve news sections */
+.news {
+    text-align: center !important;
+    margin: 40px auto !important;
+    padding: 20px !important;
+    max-width: 800px !important;
+}
+
+.news h1, .news h2 {
+    color: #fff !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;
+    margin-bottom: 20px !important;
+}
+
+/* Fix centershow section */
+.centershow {
+    max-width: 800px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    background: rgba(0, 0, 0, 0.7) !important;
+    border-radius: 8px !important;
+    margin-bottom: 40px !important;
+}
+
+.databtn {
+    text-align: center !important;
+    margin-bottom: 20px !important;
+}
+
+.databtn .btn {
+    margin: 0 10px !important;
+    min-width: 100px !important;
+}
+
+#showalldata {
+    background: rgba(255, 255, 255, 0.1) !important;
+    padding: 20px !important;
+    border-radius: 8px !important;
+    color: #fff !important;
+    text-align: center !important;
+}
+
+/* Fix footer and class sections */
+.footerclassbox {
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 40px 20px !important;
+}
+
+.classboximg {
+    text-align: center !important;
+}
+
+.classboximg img {
+    cursor: pointer !important;
+    margin: 10px !important;
+    transition: transform 0.3s ease !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3) !important;
+}
+
+.classboximg img:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5) !important;
+}
+
+#class1information {
+    background: rgba(0, 0, 0, 0.8) !important;
+    padding: 20px !important;
+    border-radius: 8px !important;
+    margin-top: 20px !important;
+    color: #fff !important;
+    max-width: 800px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Responsive improvements */
+@media (max-width: 1024px) {
+    .sidenav {
+        right: 10px !important;
+    }
+    
+    .discord-widget-container {
+        left: 10px !important;
+        width: 300px !important;
+        height: 400px !important;
+    }
+    
+    .main-content-wrapper,
+    .content-center,
+    .containerss {
+        padding: 0 15px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .discord-widget-container {
+        display: none !important;
+    }
+    
+    .sidenav {
+        position: relative !important;
+        right: auto !important;
+        transform: none !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        margin: 20px 0 !important;
+        top: auto !important;
+    }
+    
+    .sidenav a {
+        width: 50px !important;
+        height: 50px !important;
+        margin: 0 5px !important;
+    }
+    
+    .containerss,
+    .content-center {
+        padding: 0 10px !important;
+    }
+    
+    .classboximg img {
+        width: 40% !important;
+        margin: 5px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .news h1, .news h2 {
+        font-size: 24px !important;
+    }
+    
+    .classboximg img {
+        width: 45% !important;
+    }
+    
+    .centershow {
+        padding: 15px !important;
+    }
+}
+
+/* Fix any layout overflow issues */
+body {
+    overflow-x: hidden !important;
+}
+
+/* Ensure proper spacing between sections */
+.section-spacer {
+    margin: 60px 0 !important;
+}
